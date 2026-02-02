@@ -10,6 +10,7 @@
         <geometry>
           <mesh>
             <uri>meshes/curved_tunnel.stl</uri>
+            <scale>0.5556 0.5556 0.5556</scale>
           </mesh>
         </geometry>
       </collision>
@@ -19,6 +20,7 @@
         <geometry>
           <mesh>
             <uri>meshes/curved_tunnel.stl</uri>
+            <scale>0.5556 0.5556 0.5556</scale>
           </mesh>
         </geometry>
         <material>
